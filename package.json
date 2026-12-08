@@ -1,0 +1,30 @@
+{
+  "name": "sysconnect",
+  "version": "1.0.0",
+  "description": "Engineering learning and system design platform",
+  "main": "index.js",
+  "scripts": {
+    "test": "turbo test",
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "clean": "turbo clean"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.4.1",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.4.1",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "turbo": "^2.11.14"
+  }
+}
