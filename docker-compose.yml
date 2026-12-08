@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: sysconnect-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: sysconnect
+      POSTGRES_PASSWORD: sysconnect_dev_password
+      POSTGRES_DB: sysconnect
+    ports:
+      - "5432:5432"
+    volumes:
+      - sysconnect_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sysconnect -d sysconnect"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  sysconnect_postgres_data:
